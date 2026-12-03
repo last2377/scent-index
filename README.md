@@ -1,4 +1,4 @@
-# SCENT INDEX — personal fragrance catalogue
+# SCENT DISCOVERY — personal fragrance catalogue
 
 A free, static fragrance catalogue you can run on your PC and publish online. No account, database, API key or paid service required.
 
@@ -21,7 +21,7 @@ This version does not scrape retailers or automatically refresh prices. Retailer
 ## Run locally (Windows)
 
 1. Install Node.js LTS from https://nodejs.org/ (if it is not already installed).
-2. Open the `scent-index` folder in File Explorer.
+2. Open the `scent-discovery` folder in File Explorer.
 3. Click the address bar, type `cmd`, and press Enter.
 4. Run:
 
@@ -40,7 +40,7 @@ Do not double-click `index.html` directly: the browser may block loading the JSO
 Recommended: GitHub Pages.
 
 1. Create a free GitHub account at https://github.com/ if needed.
-2. Create a new public repository, e.g. `scent-index`.
+2. Create a new public repository, e.g. `scent-discovery`.
 3. Upload the contents of this folder (keep `data/` as a folder).
 4. In the repository, open **Settings → Pages**.
 5. Under **Build and deployment**, select **Deploy from a branch**.
