@@ -1,0 +1,581 @@
+[
+  {
+    "id": "sauvage-edp",
+    "name": "Sauvage Eau de Parfum",
+    "brand": "Dior",
+    "price": 89.0,
+    "size": "100ml",
+    "concentration": "EDP",
+    "family": "Fresh \u00b7 Spicy",
+    "notes": [
+      "Bergamot",
+      "Sichuan pepper",
+      "Vanilla",
+      "Ambroxan"
+    ],
+    "gender": "Masculine",
+    "season": [
+      "All year",
+      "Spring",
+      "Summer"
+    ],
+    "occasion": [
+      "Everyday",
+      "Date night"
+    ],
+    "longevity": "Long",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "A fresh, spicy aromatic profile with a warm vanilla-amber base."
+  },
+  {
+    "id": "bleu-chanel-edp",
+    "name": "Bleu de Chanel Eau de Parfum",
+    "brand": "Chanel",
+    "price": 112.0,
+    "size": "100ml",
+    "concentration": "EDP",
+    "family": "Woody \u00b7 Aromatic",
+    "notes": [
+      "Citrus",
+      "Incense",
+      "Ginger",
+      "Sandalwood"
+    ],
+    "gender": "Masculine",
+    "season": [
+      "All year",
+      "Autumn"
+    ],
+    "occasion": [
+      "Office",
+      "Everyday",
+      "Evening"
+    ],
+    "longevity": "Long",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "Polished citrus woods with incense and a smooth sandalwood dry-down."
+  },
+  {
+    "id": "terre-hermes-edt",
+    "name": "Terre d\u2019Herm\u00e8s Eau de Toilette",
+    "brand": "Herm\u00e8s",
+    "price": 79.0,
+    "size": "100ml",
+    "concentration": "EDT",
+    "family": "Woody \u00b7 Citrus",
+    "notes": [
+      "Orange",
+      "Grapefruit",
+      "Mineral",
+      "Vetiver"
+    ],
+    "gender": "Masculine",
+    "season": [
+      "Spring",
+      "Summer",
+      "Autumn"
+    ],
+    "occasion": [
+      "Office",
+      "Everyday"
+    ],
+    "longevity": "Moderate",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "Dry, mineral citrus with earthy vetiver and woods."
+  },
+  {
+    "id": "oud-for-glory",
+    "name": "Oud for Glory",
+    "brand": "Lattafa",
+    "price": 28.0,
+    "size": "100ml",
+    "concentration": "EDP",
+    "family": "Oud \u00b7 Spicy",
+    "notes": [
+      "Saffron",
+      "Nutmeg",
+      "Lavender",
+      "Oud",
+      "Patchouli"
+    ],
+    "gender": "Unisex",
+    "season": [
+      "Autumn",
+      "Winter"
+    ],
+    "occasion": [
+      "Evening",
+      "Date night"
+    ],
+    "longevity": "Very long",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "Bold saffron and oud over a dark, woody base."
+  },
+  {
+    "id": "khamrah",
+    "name": "Khamrah",
+    "brand": "Lattafa",
+    "price": 34.0,
+    "size": "100ml",
+    "concentration": "EDP",
+    "family": "Gourmand \u00b7 Amber",
+    "notes": [
+      "Cinnamon",
+      "Dates",
+      "Praline",
+      "Vanilla",
+      "Tonka"
+    ],
+    "gender": "Unisex",
+    "season": [
+      "Autumn",
+      "Winter"
+    ],
+    "occasion": [
+      "Evening",
+      "Date night"
+    ],
+    "longevity": "Very long",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "Sweet, spiced gourmand warmth with a rich amber finish."
+  },
+  {
+    "id": "shaghaf-oud",
+    "name": "Shaghaf Oud",
+    "brand": "Swiss Arabian",
+    "price": 39.0,
+    "size": "75ml",
+    "concentration": "EDP",
+    "family": "Oud \u00b7 Gourmand",
+    "notes": [
+      "Saffron",
+      "Oud",
+      "Praline",
+      "Vanilla"
+    ],
+    "gender": "Unisex",
+    "season": [
+      "Autumn",
+      "Winter"
+    ],
+    "occasion": [
+      "Evening",
+      "Date night"
+    ],
+    "longevity": "Very long",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "A dense oud and praline composition with pronounced sweetness."
+  },
+  {
+    "id": "club-de-nuit-intense",
+    "name": "Club de Nuit Intense Man",
+    "brand": "Armaf",
+    "price": 34.0,
+    "size": "105ml",
+    "concentration": "EDT",
+    "family": "Woody \u00b7 Fruity",
+    "notes": [
+      "Lemon",
+      "Pineapple",
+      "Birch",
+      "Musk",
+      "Ambergris"
+    ],
+    "gender": "Masculine",
+    "season": [
+      "Spring",
+      "Summer",
+      "Autumn"
+    ],
+    "occasion": [
+      "Everyday",
+      "Evening"
+    ],
+    "longevity": "Long",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "Bright fruity-smoky woods with a strong, familiar trail."
+  },
+  {
+    "id": "hawas-ice",
+    "name": "Hawas Ice",
+    "brand": "Rasasi",
+    "price": 43.0,
+    "size": "100ml",
+    "concentration": "EDP",
+    "family": "Fresh \u00b7 Aquatic",
+    "notes": [
+      "Apple",
+      "Lemon",
+      "Plum",
+      "Citrus",
+      "Musk"
+    ],
+    "gender": "Masculine",
+    "season": [
+      "Spring",
+      "Summer"
+    ],
+    "occasion": [
+      "Gym",
+      "Everyday",
+      "Beach"
+    ],
+    "longevity": "Long",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "Crisp fruity freshness with a clean musky base."
+  },
+  {
+    "id": "imagination",
+    "name": "Imagination",
+    "brand": "Louis Vuitton",
+    "price": 260.0,
+    "size": "100ml",
+    "concentration": "EDP",
+    "family": "Citrus \u00b7 Tea",
+    "notes": [
+      "Citron",
+      "Bergamot",
+      "Neroli",
+      "Ginger",
+      "Black tea"
+    ],
+    "gender": "Masculine",
+    "season": [
+      "Spring",
+      "Summer",
+      "All year"
+    ],
+    "occasion": [
+      "Office",
+      "Everyday"
+    ],
+    "longevity": "Long",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "Airy citrus and ginger with a refined tea and ambergris impression."
+  },
+  {
+    "id": "aventus",
+    "name": "Aventus",
+    "brand": "Creed",
+    "price": 295.0,
+    "size": "100ml",
+    "concentration": "EDP",
+    "family": "Fruity \u00b7 Woody",
+    "notes": [
+      "Pineapple",
+      "Blackcurrant",
+      "Birch",
+      "Musk",
+      "Oakmoss"
+    ],
+    "gender": "Masculine",
+    "season": [
+      "Spring",
+      "Summer",
+      "Autumn"
+    ],
+    "occasion": [
+      "Office",
+      "Evening",
+      "Everyday"
+    ],
+    "longevity": "Long",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "Fruity woods with smoky facets and a mossy base."
+  },
+  {
+    "id": "oud-wood",
+    "name": "Oud Wood",
+    "brand": "Tom Ford",
+    "price": 205.0,
+    "size": "50ml",
+    "concentration": "EDP",
+    "family": "Woody \u00b7 Oud",
+    "notes": [
+      "Oud",
+      "Cardamom",
+      "Sandalwood",
+      "Vetiver",
+      "Amber"
+    ],
+    "gender": "Unisex",
+    "season": [
+      "Autumn",
+      "Winter",
+      "All year"
+    ],
+    "occasion": [
+      "Evening",
+      "Date night"
+    ],
+    "longevity": "Moderate",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "Smooth, restrained woods and spice with a soft oud character."
+  },
+  {
+    "id": "the-most-wanted",
+    "name": "The Most Wanted Parfum",
+    "brand": "Azzaro",
+    "price": 78.0,
+    "size": "100ml",
+    "concentration": "Parfum",
+    "family": "Amber \u00b7 Spicy",
+    "notes": [
+      "Ginger",
+      "Toffee",
+      "Bourbon vanilla",
+      "Woods"
+    ],
+    "gender": "Masculine",
+    "season": [
+      "Autumn",
+      "Winter"
+    ],
+    "occasion": [
+      "Evening",
+      "Date night"
+    ],
+    "longevity": "Very long",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "Sweet spicy amber with a warm toffee-vanilla character."
+  },
+  {
+    "id": "wanted-by-night",
+    "name": "Wanted by Night",
+    "brand": "Azzaro",
+    "price": 58.0,
+    "size": "100ml",
+    "concentration": "EDP",
+    "family": "Spicy \u00b7 Woody",
+    "notes": [
+      "Cinnamon",
+      "Mandarin",
+      "Tobacco",
+      "Cedar"
+    ],
+    "gender": "Masculine",
+    "season": [
+      "Autumn",
+      "Winter"
+    ],
+    "occasion": [
+      "Evening",
+      "Date night"
+    ],
+    "longevity": "Long",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "Warm cinnamon and tobacco over darker woods."
+  },
+  {
+    "id": "layton",
+    "name": "Layton",
+    "brand": "Parfums de Marly",
+    "price": 215.0,
+    "size": "125ml",
+    "concentration": "EDP",
+    "family": "Amber \u00b7 Aromatic",
+    "notes": [
+      "Apple",
+      "Lavender",
+      "Vanilla",
+      "Pepper",
+      "Sandalwood"
+    ],
+    "gender": "Masculine",
+    "season": [
+      "Autumn",
+      "Winter",
+      "Spring"
+    ],
+    "occasion": [
+      "Office",
+      "Evening",
+      "Date night"
+    ],
+    "longevity": "Very long",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "Aromatic apple and lavender wrapped in vanilla and woods."
+  },
+  {
+    "id": "luna-rossa-carbon",
+    "name": "Luna Rossa Carbon",
+    "brand": "Prada",
+    "price": 67.0,
+    "size": "100ml",
+    "concentration": "EDT",
+    "family": "Fresh \u00b7 Aromatic",
+    "notes": [
+      "Bergamot",
+      "Pepper",
+      "Lavender",
+      "Ambroxan"
+    ],
+    "gender": "Masculine",
+    "season": [
+      "Spring",
+      "Summer",
+      "All year"
+    ],
+    "occasion": [
+      "Office",
+      "Everyday"
+    ],
+    "longevity": "Moderate",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "Clean metallic freshness with aromatic lavender."
+  },
+  {
+    "id": "gentleman-reserve-privee",
+    "name": "Gentleman R\u00e9serve Priv\u00e9e",
+    "brand": "Givenchy",
+    "price": 83.0,
+    "size": "100ml",
+    "concentration": "EDP",
+    "family": "Amber \u00b7 Woody",
+    "notes": [
+      "Whisky",
+      "Chestnut",
+      "Iris",
+      "Cedar",
+      "Vanilla"
+    ],
+    "gender": "Masculine",
+    "season": [
+      "Autumn",
+      "Winter"
+    ],
+    "occasion": [
+      "Evening",
+      "Date night"
+    ],
+    "longevity": "Long",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "Elegant iris with a boozy chestnut and woody amber warmth."
+  },
+  {
+    "id": "tuxedo",
+    "name": "Tuxedo",
+    "brand": "Yves Saint Laurent",
+    "price": 220.0,
+    "size": "75ml",
+    "concentration": "EDP",
+    "family": "Chypre \u00b7 Spicy",
+    "notes": [
+      "Black pepper",
+      "Coriander",
+      "Rose",
+      "Patchouli",
+      "Vanilla"
+    ],
+    "gender": "Unisex",
+    "season": [
+      "Autumn",
+      "Winter",
+      "All year"
+    ],
+    "occasion": [
+      "Evening",
+      "Date night"
+    ],
+    "longevity": "Long",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "Polished spicy patchouli with a refined vanilla finish."
+  },
+  {
+    "id": "ana-abiyedh-rouge",
+    "name": "Ana Abiyedh Rouge",
+    "brand": "Lattafa",
+    "price": 19.0,
+    "size": "60ml",
+    "concentration": "EDP",
+    "family": "Amber \u00b7 Sweet",
+    "notes": [
+      "Saffron",
+      "Bitter almond",
+      "Jasmine",
+      "Ambergris"
+    ],
+    "gender": "Unisex",
+    "season": [
+      "All year",
+      "Autumn"
+    ],
+    "occasion": [
+      "Everyday",
+      "Evening"
+    ],
+    "longevity": "Long",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "Sweet amber with a saffron-almond opening."
+  },
+  {
+    "id": "encre-noire",
+    "name": "Encre Noire",
+    "brand": "Lalique",
+    "price": 24.0,
+    "size": "100ml",
+    "concentration": "EDT",
+    "family": "Woody \u00b7 Earthy",
+    "notes": [
+      "Cypress",
+      "Vetiver",
+      "Cashmere wood",
+      "Musk"
+    ],
+    "gender": "Masculine",
+    "season": [
+      "Autumn",
+      "Winter"
+    ],
+    "occasion": [
+      "Office",
+      "Evening"
+    ],
+    "longevity": "Moderate",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "Dark, earthy vetiver with a dry woody character."
+  },
+  {
+    "id": "molecule-01",
+    "name": "Molecule 01",
+    "brand": "Escentric Molecules",
+    "price": 75.0,
+    "size": "100ml",
+    "concentration": "EDT",
+    "family": "Woody \u00b7 Minimal",
+    "notes": [
+      "Iso E Super"
+    ],
+    "gender": "Unisex",
+    "season": [
+      "All year"
+    ],
+    "occasion": [
+      "Office",
+      "Everyday"
+    ],
+    "longevity": "Moderate",
+    "retailer": "Sample price",
+    "url": "",
+    "description": "Minimal, transparent cedar-like woods that sit close to skin."
+  }
+]

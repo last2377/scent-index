@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11100f">
+  <meta name="description" content="A personal fragrance catalogue with powerful UK price filters.">
+  <title>SCENT INDEX — Fragrance finder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">S</span><span>SCENT<span class="brand-light">INDEX</span><small>YOUR PERSONAL FRAGRANCE DATABASE</small></span></a>
+  <nav><a class="active" href="#catalogue">Catalogue</a><a href="#how">How it works</a></nav>
+  <button class="saved-nav" id="savedToggle">♡ <span>Saved</span> <b id="savedCount">0</b></button>
+</header>
+<main>
+  <section class="hero">
+    <div class="eyebrow"><span class="live-dot"></span> PERSONAL FRAGRANCE DISCOVERY</div>
+    <h1>Find your next<br><em>signature scent.</em></h1>
+    <p class="hero-copy">Explore fragrances by price, notes, character and occasion. A cleaner way to find what’s worth smelling.</p>
+    <div class="hero-stats"><div><strong id="heroCount">20</strong><span>FRAGRANCES</span></div><i></i><div><strong>£ GBP</strong><span>UK PRICE FORMAT</span></div><i></i><div><strong>100%</strong><span>YOUR COLLECTION</span></div></div>
+    <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+  </section>
+  <section class="catalogue-wrap" id="catalogue">
+    <div class="section-heading"><div><div class="eyebrow">THE COLLECTION / 001</div><h2>Fragrance catalogue</h2></div><button class="outline-btn" id="addOpen">＋ Add fragrance</button></div>
+    <div class="layout">
+      <aside class="filters">
+        <div class="filter-head"><h3>Refine results</h3><button id="resetFilters">Reset</button></div>
+        <label class="field-label" for="search">SEARCH</label><div class="searchbox"><span>⌕</span><input id="search" placeholder="Name, brand or note…"></div>
+        <div class="filter-block">
+          <div class="filter-title"><span>PRICE RANGE</span><b>GBP £</b></div>
+          <div class="price-inputs"><label>MIN £<input id="minPrice" type="number" min="0" value="0"></label><label>MAX £<input id="maxPrice" type="number" min="0" value="300"></label></div>
+          <input id="priceRange" class="range" type="range" min="0" max="300" value="300">
+          <div class="range-ends"><span>£0</span><span>£300+</span></div>
+          <div class="quick-prices"><button data-min="0" data-max="25">Under £25</button><button data-min="25" data-max="50">£25–50</button><button data-min="50" data-max="75">£50–75</button><button data-min="75" data-max="100">£75–100</button></div>
+        </div>
+        <div class="filter-block"><label class="field-label" for="brandFilter">BRAND</label><select id="brandFilter"><option value="">All brands</option></select></div>
+        <div class="filter-block"><label class="field-label" for="familyFilter">SCENT FAMILY</label><select id="familyFilter"><option value="">All scent families</option></select></div>
+        <div class="filter-block"><label class="field-label" for="concentrationFilter">CONCENTRATION</label><select id="concentrationFilter"><option value="">All concentrations</option><option>EDT</option><option>EDP</option><option>Parfum</option><option>Extrait</option></select></div>
+        <div class="filter-block"><label class="field-label" for="genderFilter">STYLE</label><select id="genderFilter"><option value="">All styles</option><option>Masculine</option><option>Feminine</option><option>Unisex</option></select></div>
+        <div class="filter-block"><label class="field-label" for="noteFilter">KEY NOTE</label><select id="noteFilter"><option value="">Any note</option></select></div>
+        <div class="filter-block"><label class="field-label" for="longevityFilter">LONGEVITY</label><select id="longevityFilter"><option value="">Any longevity</option><option>Moderate</option><option>Long</option><option>Very long</option></select></div>
+        <div class="filter-block"><label class="field-label" for="occasionFilter">OCCASION</label><select id="occasionFilter"><option value="">Any occasion</option><option>Office</option><option>Everyday</option><option>Date night</option><option>Evening</option><option>Gym</option><option>Beach</option></select></div>
+        <label class="checkline"><input id="savedOnly" type="checkbox"> Show saved fragrances only</label>
+      </aside>
+      <div class="results">
+        <div class="results-top"><div><span class="result-count" id="resultCount">20 fragrances</span><span class="result-sub"> · sample catalogue</span></div><select id="sort"><option value="featured">Sort: Featured</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="name">Name: A–Z</option></select></div>
+        <div class="notice"><span>ⓘ</span><p><strong>Starter data:</strong> prices shown are editable sample values, not live retailer quotes. Add your own verified UK prices and shop links.</p></div>
+        <div class="online-search">
+          <div><strong>Explore the extended fragrance database</strong><small>Search verified fragrance profiles from an external catalogue of 1,400+ perfumes.</small></div>
+          <button class="outline-btn" id="onlineSearchBtn">Search extended database ↗</button>
+        </div>
+        <div class="api-status" id="apiStatus" aria-live="polite"></div>
+        <div class="cards" id="cards"></div>
+        <div class="empty hidden" id="empty"><span>⌕</span><h3>No fragrances found</h3><p>Try widening your price range or clearing a filter.</p><button class="outline-btn" id="emptyReset">Clear filters</button></div>
+        <div class="footnote">Prices are in GBP. Availability and retailer pricing can change. Always verify before purchasing.</div>
+      </div>
+    </div>
+  </section>
+  <section class="how" id="how"><div class="eyebrow">BUILT AROUND YOUR TASTE</div><h2>Your database.<br><em>Your rules.</em></h2><p>Filter by budget first, then narrow down by the notes and character you actually enjoy. Save favourites and export your collection whenever you want.</p><div class="how-points"><span>01 / Price-led discovery</span><span>02 / Notes & scent families</span><span>03 / Saved shortlist</span><span>04 / Import & export ready</span></div></section>
+</main>
+<footer><span>SCENT INDEX © 2026</span><span>PERSONAL PROJECT · UK / GBP</span><button id="exportBtn">Export catalogue ↗</button><label class="import-label">Import JSON <input id="importFile" type="file" accept=".json,application/json"></label></footer>
+
+<div class="modal hidden" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailName">
+ <div class="modal-card detail-card"><div class="modal-head"><div><div class="eyebrow">FRAGRANCE PROFILE</div><h2 id="detailName">Fragrance</h2><div class="detail-house" id="detailHouse"></div></div><button class="close" id="closeDetail">×</button></div>
+ <div class="detail-hero"><div class="bottle detail-bottle"></div><div><div class="detail-family" id="detailFamily"></div><p id="detailCharacter"></p><div class="detail-tags" id="detailTags"></div></div></div>
+ <div class="detail-grid">
+  <section><h3>Fragrance pyramid</h3><div class="pyramid" id="detailPyramid"></div></section>
+  <section><h3>Wear & character</h3><div id="detailWear"></div></section>
+  <section class="application-guide"><h3>How to apply for best results</h3><ol><li><b>Start with clean, moisturised skin.</b> Apply an unscented moisturiser first; a lightly hydrated surface can help the scent feel more comfortable.</li><li><b>Spray from a short distance.</b> Aim for a light, even mist rather than soaking one spot.</li><li><b>Choose pulse points.</b> Neck, upper chest and inner elbows are common choices. You do not need to use every point.</li><li><b>Let it dry naturally.</b> Avoid rubbing your wrists together, which can disturb the fragrance as it settles.</li><li><b>Use clothing carefully.</b> Test on an inconspicuous area first; oils and alcohol can mark delicate fabrics. Avoid silk and light-coloured materials unless the label permits it.</li><li><b>Build gradually.</b> Start with 1–2 sprays, assess the strength in your setting, then adjust. More is not automatically better.</li><li><b>Refresh only when needed.</b> Follow the product label and your own experience; longevity varies with skin, climate and concentration.</li></ol><p class="guide-note">This is general application guidance, not a manufacturer-specific spray count or a guarantee of performance.</p></section>
+ </div>
+ <div class="detail-source" id="detailSource"></div>
+ </div>
+</div>
+<div class="modal hidden" id="addModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+ <div class="modal-card"><div class="modal-head"><div><div class="eyebrow">EXPAND YOUR DATABASE</div><h2 id="modalTitle">Add a fragrance</h2></div><button class="close" id="closeModal">×</button></div>
+ <form id="addForm" class="add-form">
+  <label>Fragrance name<input name="name" required placeholder="e.g. Oud Satin Mood"></label><label>Brand<input name="brand" required placeholder="e.g. Maison Francis Kurkdjian"></label>
+  <div class="form-row"><label>Price (£)<input name="price" type="number" min="0" step=".01" required placeholder="75"></label><label>Size<input name="size" placeholder="100ml"></label></div>
+  <div class="form-row"><label>Concentration<select name="concentration"><option>EDP</option><option>EDT</option><option>Parfum</option><option>Extrait</option><option>Other</option></select></label><label>Style<select name="gender"><option>Unisex</option><option>Masculine</option><option>Feminine</option></select></label></div>
+  <label>Scent family<input name="family" placeholder="e.g. Amber · Woody"></label><label>Key notes <small>comma separated</small><input name="notes" placeholder="Oud, rose, saffron"></label>
+  <label>Retailer / source<input name="retailer" placeholder="e.g. Notino"></label><label>Product link<input name="url" type="url" placeholder="https://…"></label><label>Product image URL <small>Use an image you own or have permission to display</small><input name="image" type="url" placeholder="https://…"></label>
+  <label>Short description<textarea name="description" rows="2" placeholder="What does it smell like?"></textarea></label>
+  <button class="primary-btn" type="submit">Save fragrance</button>
+ </form></div>
+</div>
+<script src="./app.js"></script>
+</body></html>
